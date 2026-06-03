@@ -1,0 +1,11 @@
+rank,candidate_id,name,email,score,skills
+1,44,,,0.4106,"GCP, Sales, Redux, PostgreSQL, Airflow, SAP"
+2,10,,,0.3724,"Recommendation Systems, Scrum, FastAPI, Hugging Face Transformers, AWS, Snowflake, Spring Boot, PostgreSQL"
+3,42,,,0.3722,"Elasticsearch, OpenSearch, Airflow, Kubeflow, Fine-tuning LLMs, Haystack, OpenCV, TensorFlow"
+4,39,,,0.3652,"SQL, Spring Boot, Accounting, Rust, Redux, SAP, Weights & Biases, REST APIs"
+5,24,,,0.3536,"JavaScript, Spark, GCP, TypeScript, LangChain, Apache Flink, ETL, Redis"
+6,2,,,0.3531,"Angular, SEO, Excel, Accounting, Kubernetes, Databricks"
+7,20,,,0.3235,"Hadoop, PostgreSQL, Kafka, Microservices, AWS, TypeScript, ETL, Spring Boot"
+8,13,,,0.3141,"FAISS, BigQuery, React, OpenSearch, OpenCV, YOLO, SAP, SEO"
+9,46,,,0.3075,"FastAPI, Java, Excel, Tally, SQL, Scrum, Hadoop"
+10,32,,,0.3031,"Kubernetes, Data Pipelines, Snowflake, CI/CD, SEO, ETL, Airflow, TypeScript"
